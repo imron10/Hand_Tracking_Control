@@ -9,6 +9,17 @@
 
 Aplikasi desktop berbasis Python yang memungkinkan pengguna mengontrol komputer menggunakan gerakan tangan secara real-time melalui kamera. Sistem mendeteksi posisi tangan dan jari, menginterpretasikan gerakan sebagai perintah, dan mengeksekusi aksi sistem seperti klik, scroll, dan drag tanpa memerlukan perangkat input fisik.
 
+## 🎥 Demo
+
+> **Note**: Demo video akan segera ditambahkan. Untuk saat ini, silakan ikuti panduan Quick Start di bawah.
+
+| Gesture | Demo | Fungsi |
+|---------|------|--------|
+| 👉 Point | *Video coming soon* | Kontrol kursor mouse |
+| 🤏 Pinch | *Video coming soon* | Klik kiri |
+| ✊ Fist | *Video coming soon* | Drag mode |
+| ✋ Open Hand | *Video coming soon* | Scroll vertikal |
+
 ---
 
 ## 🚀 Quick Start
