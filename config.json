@@ -1,0 +1,10 @@
+{
+  "confidence_threshold": 0.7,
+  "max_hands": 2,
+  "camera_resolution": "640x480",
+  "camera_index": 0,
+  "gesture_customization_enabled": false,
+  "gesture_action_map": {},
+  "dead_zone_radius": 10,
+  "log_file_path": "logs/app.log"
+}

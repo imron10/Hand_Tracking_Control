@@ -1,0 +1,8 @@
+mediapipe==0.10.35
+opencv-python==4.10.0.84
+pynput==1.7.7
+psutil==6.1.0
+hypothesis==6.112.2
+pytest==8.3.3
+pytest-mock==3.14.0
+pytest-benchmark==4.0.0
